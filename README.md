@@ -22,12 +22,12 @@ A U-Net model was used for image segmentation because it is commonly applied to 
 
 The general workflow of the project includes:
 
-1. Preparing aerial image data.
-2. Manually creating training labels using Label Studio.
-3. Exporting and organizing the labelled data.
-4. Splitting the dataset into training, validation, and test sets.
-5. Training a U-Net model for semantic segmentation.
-6. Evaluating the model outputs on vegetation-type classification.
+
+1. Manually creating training labels using Label Studio.
+2. Exporting and organizing the labelled data.
+3. Splitting the dataset into training, validation, and test sets.
+4. Training a U-Net model for semantic segmentation.
+5. Evaluating the model outputs on vegetation-type classification.
 
 ## Repository Structure
 
